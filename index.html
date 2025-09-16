@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="title">User list rendering dom manupulation</h1>
+
+    <div class="users"></div>
+
+    <template class="container">
+        <div class="user">
+            <div class="avatar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX4q0-hFsRa8s1kzziYZVHIW1zg-yH0S2POA&s" alt="Avatar" srcset="">
+            </div>
+            <div class="user-info">
+                <div class="username">userName</div>
+                <div class="name">Name</div>
+                <div class="email">email@gmail.com</div>
+            </div>
+        </div>
+    </template>
+</body>
+</html>
